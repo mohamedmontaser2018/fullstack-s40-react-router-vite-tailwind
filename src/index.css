@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.header-home {
+  background: linear-gradient(120deg, rgba(67, 157, 165, .85), rgba(91, 162, 140, .85)),
+    url("https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1600") center/cover;
+}
+.touch-home {
+  background: linear-gradient(rgba(67, 157, 165, .9), rgba(67, 157, 165, .9)),
+    url("https://images.unsplash.com/photo-1584515933487-779824d29309?w=1600") center/cover;
+}
